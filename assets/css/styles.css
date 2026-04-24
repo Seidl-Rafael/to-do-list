@@ -1,0 +1,89 @@
+* {
+    font-size: 62.5%;
+}
+
+body {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    background-color: #f9f9f9;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: block;
+    margin: auto;
+    max-width: 120rem;
+    border: 1px solid rgb(145, 134, 143);
+    padding: 4rem 4rem;
+}
+
+.container input, button {
+    font-size: 2rem;
+}
+
+.container ul li {
+    font-size: 2.6rem;
+}
+
+.container h1 {
+    font-size: 4rem;
+    justify-self: center;
+}
+
+.container li{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-left: -4rem;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    background-color: rgb(255, 229, 247);
+}
+
+.container .btn {
+    justify-content: right;
+}
+
+.container li button {
+    color: #fff;
+}
+
+.x {
+    padding: 0.5rem 1rem;
+    background-color: #ff0000;
+}
+
+.x:hover {
+    background-color: #ff4646;
+    cursor: pointer;
+}
+
+.edit {
+    background-color: #2222ff;
+    padding-bottom: 0.45rem;
+}
+
+.edit:hover {
+    background-color: #3d57ff;
+    cursor: pointer;
+}
+
+#add {
+    padding: 0.7rem 2rem;
+    background-color: #0da200;
+    color: #f9f9f9;
+    border-radius: 30px;
+}
+
+#add:hover {
+    background-color: #00cb0e;
+    cursor: pointer;
+}
